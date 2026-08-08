@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Letter for you Khrub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <!-- Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-icon">💌</div>
+        <div>
+          <h1>A Letter for Krhub</h1>
+          <p>a little apology from <span>LJ</span> ♡</p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#letter">My Letter</a>
+        <a href="#memories">Memories</a>
+        <a href="#promises">Promises</a>
+      </nav>
+
+      <button class="pill-btn">💗 For Krhub</button>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="floating-note left-note">
+        No excuses ♡
+      </div>
+
+      <div class="floating-note right-note">
+        Pride not found ☁️
+      </div>
+
+      <div class="hero-content">
+        <h2>I’m so sorry, Krhub.</h2>
+        <p class="subtitle">
+          That was a misunderstanding, and I know it still hurt you.
+          <span>I truly regret it.</span>
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#letter" class="primary-btn">💌 Read My Letter</a>
+          <button class="secondary-btn" id="forgiveScrollBtn">💗 Will You Forgive Me?</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Section -->
+    <section class="main-grid">
+      <!-- Letter -->
+      <div class="letter-card" id="letter">
+        <div class="letter-header">Just for you, Jen ♡</div>
+
+        <div class="letter-body">
+          <p>Hi Jen,</p>
+
+          <p>
+            I made this little website kasi gusto ko talagang mag-sorry nang maayos.
+            What happened was a misunderstanding, pero I know nasaktan pa rin kita,
+            and I feel really bad about that.
+          </p>
+
+          <p>
+            Hindi ko man mabawi agad what happened, I want you to know na sincere
+            ako sa apology ko. Ayokong isipin mo na wala lang sa akin ’yon, because
+            you really matter to me.
+          </p>
+
+          <p>
+            I’m sorry if naging magulo, or if may nasabi or nagawa ako that made you
+            feel bad. I really didn’t mean for things to end up that way. I just want
+            you to know na this apology is genuine, and I’m willing to make it right,
+            one step at a time.
+          </p>
+
+          <p>
+            Hindi ko alam if enough ba itong website na ginawa ko, but I hope maramdaman
+            mo na this came from me, from the heart. Hindi lang ito basta design-design
+            lang hahaha, effort talaga ito because you matter to me.
+          </p>
+
+          <div class="signature">
+            <p>With love and sincerity,</p>
+            <h3>LJ ♡</h3>
+          </div>
+        </div>
+      </div>
+
+      <!-- GIF card -->
+      <div class="gif-card">
+        <div class="gif-title">Apology GIF / sticker here</div>
+        <img src="bear.gif" alt="Apology GIF" class="gif-image" />
+        <p>I didn’t mean to make you sad...</p>
+        <h4>Please forgive me? 🥺</h4>
+      </div>
+    </section>
+
+    <!-- Surprise / Memories -->
+    <section class="extras-section">
+      <div class="surprise-card" id="memories">
+        <h3>Tap for a surprise 🎁</h3>
+        <button id="surpriseBtn" class="primary-btn small-btn">Open Surprise</button>
+        <div id="surpriseMessage" class="hidden-message">
+          You still mean so much to me. This apology is real, and so is my effort. ♡
+        </div>
+      </div>
+
+      <div class="promise-card" id="promises">
+        <h3>Little Promises 🌷</h3>
+        <ul>
+          <li>I will communicate better.</li>
+          <li>I will not ignore your feelings.</li>
+          <li>I will be more careful with my words.</li>
+          <li>I will try to make things right sincerely.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Forgive Section -->
+    <section class="forgive-panel" id="forgive">
+      <h2>Forgive me?</h2>
+      <div class="forgive-buttons">
+        <button class="yes-btn" id="yesBtn">🤍 Okay ♡</button>
+        <button class="maybe-btn" id="maybeBtn">☁️ Still thinking...</button>
+        <button class="no-btn" id="noBtn">No 😭</button>
+      </div>
+      <p class="forgive-subtext">I’ll keep trying to earn your smile. 💗</p>
+    </section>
+
+    <!-- Popup Modal -->
+    <div class="modal hidden" id="modal">
+      <div class="modal-content">
+        <span class="close-btn" id="closeModal">&times;</span>
+        <h2 id="modalTitle">Message</h2>
+        <p id="modalText"></p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>Made with all my heart — for you, Krhub. ♡</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
