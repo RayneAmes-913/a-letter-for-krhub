@@ -3,13 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>A Letter for you Khrub</title>
+  <title>A Letter for Krhub</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="page-wrapper">
 
-    <!-- Header -->
     <header class="topbar">
       <div class="brand">
         <div class="brand-icon">💌</div>
@@ -26,18 +25,12 @@
         <a href="#promises">Promises</a>
       </nav>
 
-      <button class="pill-btn">💗 For Krhub</button>
+      <button class="pill-btn" id="topLetterBtn">💗 For Krhub</button>
     </header>
 
-    <!-- Hero -->
     <section class="hero" id="home">
-      <div class="floating-note left-note">
-        No excuses ♡
-      </div>
-
-      <div class="floating-note right-note">
-        Pride not found ☁️
-      </div>
+      <div class="floating-note left-note">No excuses ♡</div>
+      <div class="floating-note right-note">Pride not found ☁️</div>
 
       <div class="hero-content">
         <h2>I’m so sorry, Krhub.</h2>
@@ -47,63 +40,81 @@
         </p>
 
         <div class="hero-buttons">
-          <a href="#letter" class="primary-btn">💌 Read My Letter</a>
+          <button class="primary-btn" id="openLetterBtn">💌 Read My Letter</button>
           <button class="secondary-btn" id="forgiveScrollBtn">💗 Will You Forgive Me?</button>
         </div>
       </div>
     </section>
 
-    <!-- Main Section -->
-    <section class="main-grid">
-      <!-- Letter -->
-      <div class="letter-card" id="letter">
-        <div class="letter-header">Just for you, Jen ♡</div>
+    <section class="main-grid" id="letter">
+      <div class="envelope-section">
+        <div class="envelope-intro">
+          <span class="tiny-label">a little something for you</span>
+          <h2>One letter, sealed properly. 💌</h2>
+          <p>Tap the envelope when you’re ready.</p>
+        </div>
 
-        <div class="letter-body">
-          <p>Hi Jen,</p>
+        <div class="envelope-scene" id="envelopeScene">
+          <article class="letter-paper" id="letterPaper">
+            <div class="letter-header">Just for you, Jen ♡</div>
 
-          <p>
-            I made this little website kasi gusto ko talagang mag-sorry nang maayos.
-            What happened was a misunderstanding, pero I know nasaktan pa rin kita,
-            and I feel really bad about that.
-          </p>
+            <div class="letter-body">
+              <p>Hi Jen,</p>
 
-          <p>
-            Hindi ko man mabawi agad what happened, I want you to know na sincere
-            ako sa apology ko. Ayokong isipin mo na wala lang sa akin ’yon, because
-            you really matter to me.
-          </p>
+              <p>
+                I made this little website kasi gusto ko talagang mag-sorry nang maayos.
+                What happened was a misunderstanding, pero I know nasaktan pa rin kita,
+                and I feel really bad about that.
+              </p>
 
-          <p>
-            I’m sorry if naging magulo, or if may nasabi or nagawa ako that made you
-            feel bad. I really didn’t mean for things to end up that way. I just want
-            you to know na this apology is genuine, and I’m willing to make it right,
-            one step at a time.
-          </p>
+              <p>
+                Hindi ko man mabawi agad what happened, I want you to know na sincere
+                ako sa apology ko. Ayokong isipin mo na wala lang sa akin ’yon, because
+                you really matter to me.
+              </p>
 
-          <p>
-            Hindi ko alam if enough ba itong website na ginawa ko, but I hope maramdaman
-            mo na this came from me, from the heart. Hindi lang ito basta design-design
-            lang hahaha, effort talaga ito because you matter to me.
-          </p>
+              <p>
+                I’m sorry if naging magulo, or if may nasabi or nagawa ako that made you
+                feel bad. I really didn’t mean for things to end up that way. I just want
+                you to know na this apology is genuine, and I’m willing to make it right,
+                one step at a time.
+              </p>
 
-          <div class="signature">
-            <p>With love and sincerity,</p>
-            <h3>LJ ♡</h3>
+              <p>
+                Hindi ko alam if enough ba itong website na ginawa ko, but I hope maramdaman
+                mo na this came from me, from the heart. Hindi lang ito basta design-design
+                lang hahaha, effort talaga ito because you matter to me.
+              </p>
+
+              <div class="signature">
+                <p>With love and sincerity,</p>
+                <h3>LJ ♡</h3>
+              </div>
+            </div>
+          </article>
+
+          <div class="envelope-visual" id="envelopeVisual" role="button" tabindex="0" aria-label="Open apology letter">
+            <div class="envelope-back"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-front-left"></div>
+            <div class="envelope-front-right"></div>
+            <div class="envelope-front-bottom"></div>
+            <div class="wax-seal">♡</div>
           </div>
+
+          <button class="envelope-toggle" id="envelopeToggle">💌 Open my letter</button>
+          <p class="envelope-hint" id="envelopeHint">sealed with a tiny bit of panic and a lot of sincerity 😭</p>
         </div>
       </div>
 
-      <!-- GIF card -->
       <div class="gif-card">
-        <div class="gif-title">Apology GIF / sticker here</div>
+        <div class="gif-title">♡ apology GIF / sticker ♡</div>
         <img src="bear.gif" alt="Apology GIF" class="gif-image" />
         <p>I didn’t mean to make you sad...</p>
         <h4>Please forgive me? 🥺</h4>
       </div>
     </section>
 
-    <!-- Surprise / Memories -->
     <section class="extras-section">
       <div class="surprise-card" id="memories">
         <h3>Tap for a surprise 🎁</h3>
@@ -124,7 +135,6 @@
       </div>
     </section>
 
-    <!-- Forgive Section -->
     <section class="forgive-panel" id="forgive">
       <h2>Forgive me?</h2>
       <div class="forgive-buttons">
@@ -135,7 +145,6 @@
       <p class="forgive-subtext">I’ll keep trying to earn your smile. 💗</p>
     </section>
 
-    <!-- Popup Modal -->
     <div class="modal hidden" id="modal">
       <div class="modal-content">
         <span class="close-btn" id="closeModal">&times;</span>
@@ -144,11 +153,9 @@
       </div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
       <p>Made with all my heart — for you, Krhub. ♡</p>
     </footer>
-
   </div>
 
   <script src="script.js"></script>
